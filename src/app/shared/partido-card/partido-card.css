@@ -1,0 +1,5 @@
+.partido-card { }
+
+/* Small adjustments on top of Bootstrap */
+.partido-card .card-body { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.partido-card .card-footer { padding-top: 0.5rem; padding-bottom: 0.5rem; }

@@ -1,9 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { Home } from './pages/home/home';
+import { RouterOutlet } from '@angular/router';
+import { Navbar } from './core/navbar/navbar';
+import { Footer } from './core/footer/footer';
 
 @Component({
   selector: 'app-root',
-  imports: [Home],
+  standalone: true,
+  imports: [RouterOutlet, Navbar, Footer],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

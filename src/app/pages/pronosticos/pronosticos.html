@@ -1,0 +1,12 @@
+<div class="container py-4 pronosticos-page">
+  <h1 class="mb-3">Pronósticos</h1>
+  <p class="text-muted">Lista de partidos para pronosticar.</p>
+
+  <div *ngIf="matches.length === 0">Cargando partidos...</div>
+
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-4" *ngFor="let m of matches">
+      <app-partido-card [homeClub]="m.homeClub" [awayClub]="m.awayClub" [time]="m.time" (outcome)="onOutcome($event, m)"></app-partido-card>
+    </div>
+  </div>
+</div>

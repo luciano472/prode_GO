@@ -11,7 +11,7 @@
   gap: 2rem;
   padding: 3rem 1.5rem;
   text-align: center;
-  color: #f5f7ff;
+  color: var(--text);
 }
 
 .hero {
@@ -24,7 +24,7 @@
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #7dd3fc;
+  color: var(--brand-soft);
 }
 
 h1 {
@@ -38,7 +38,12 @@ h1 {
   max-width: 540px;
   font-size: 1.05rem;
   line-height: 1.7;
-  color: #dbeafe;
+  color: var(--muted);
+}
+
+.hero .lead,
+.hero p.lead {
+  color: #cbd5e1;
 }
 
 .cta {
@@ -46,32 +51,52 @@ h1 {
   margin-top: 1.5rem;
   padding: 0.85rem 1.5rem;
   border-radius: 999px;
-  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  background: linear-gradient(135deg, var(--brand), var(--brand-strong));
   color: #fff;
   font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 10px 30px rgba(14, 165, 233, 0.25);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .cta:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 34px rgba(37, 99, 235, 0.32);
+  box-shadow: 0 14px 34px rgba(14, 165, 233, 0.32);
 }
 
 .divider {
   width: min(320px, 80%);
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
 }
 
 .next-round {
+  width: min(100%, 360px);
   max-width: 360px;
-  padding: 1.4rem 1.6rem;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  margin: 0 auto;
+  border: 1px solid rgba(56, 189, 248, 0.18);
   border-radius: 1.25rem;
-  background: rgba(15, 23, 42, 0.6);
-  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.25);
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.98), rgba(7, 14, 26, 0.96));
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.32);
+}
+
+.next-round .card-body {
+  padding: 1.8rem 1.8rem;
+}
+
+@media (max-width: 992px) {
+  .next-round {
+    width: min(100%, 340px);
+  }
+}
+
+.next-round .card-title {
+  color: #fff;
+}
+
+.next-round .card-text,
+.next-round .text-muted {
+  color: #94a3b8 !important;
 }
 
 .section-label {
@@ -79,7 +104,7 @@ h1 {
   font-size: 0.9rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #93c5fd;
+  color: var(--brand);
 }
 
 h2 {
@@ -90,5 +115,5 @@ h2 {
 .date {
   margin: 0.45rem 0 0;
   font-size: 1rem;
-  color: #bfdbfe;
+  color: #cbd5e1;
 }

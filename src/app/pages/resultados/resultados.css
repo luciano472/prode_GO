@@ -1,1 +1,14 @@
-.resultados-page { padding: 16px; }
+.resultados-page {
+  padding: 24px 16px;
+  color: var(--text);
+}
+
+.resultados-page h1 {
+  color: var(--brand);
+  margin-bottom: 0.75rem;
+}
+
+.resultados-page p {
+  color: var(--muted);
+}
+

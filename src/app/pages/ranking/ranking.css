@@ -1,1 +1,14 @@
-.ranking-page { padding: 16px; }
+.ranking-page {
+  padding: 24px 16px;
+  color: var(--text);
+}
+
+.ranking-page h1 {
+  color: var(--brand);
+  margin-bottom: 0.75rem;
+}
+
+.ranking-page p {
+  color: var(--muted);
+}
+

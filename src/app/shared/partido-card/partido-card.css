@@ -1,5 +1,62 @@
-.partido-card { }
+.partido-card {
+  margin-bottom: 1rem;
+}
 
-/* Small adjustments on top of Bootstrap */
-.partido-card .card-body { padding-top: 0.75rem; padding-bottom: 0.75rem; }
-.partido-card .card-footer { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.partido-card .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 32px 80px rgba(2, 6, 23, 0.28);
+}
+
+.partido-card .card-body {
+  background: #0C1324;
+  padding: 1.2rem 1.25rem;
+}
+
+.partido-card .card-footer {
+  padding: 1.5rem 1.25rem;
+  border-top: 1.5px solid #15144b;
+  background: #0C1324;
+}
+
+.partido-card .h5 {
+  color: #f8f8f8;
+  font-weight: 700;
+}
+
+.partido-card .text-muted {
+  color: #b3c6e0 !important;
+}
+
+.partido-card .btn-group .btn {
+  border-radius: 0.5rem;
+  min-width: 96px;
+}
+
+.partido-card .btn-outline-success {
+  color: var(--brand);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.partido-card .btn-outline-secondary {
+  color: #94a3b8;
+  border-color: rgba(148, 163, 184, 0.25);
+}
+
+.partido-card .btn-outline-danger {
+  color: #fbbf24;
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.partido-card .btn:hover {
+  color: #fff;
+  background: lab(72.24% -16 -39.22 / 0.14);
+}
+
+.partido-card .btn-outline-danger:hover {
+  background: rgba(251, 191, 36, 0.16);
+}
+
+.partido-card .btn-outline-secondary:hover {
+  background: rgba(148, 163, 184, 0.12);
+}
+
